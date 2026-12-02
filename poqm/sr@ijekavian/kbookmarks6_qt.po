@@ -3,13 +3,14 @@
 # Marko Rosic <roske@kde.org.yu>, 2003.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2017.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kbookmarks5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-28 02:03+0000\n"
-"PO-Revision-Date: 2017-07-16 22:55+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
 "MIME-Version: 1.0\n"
@@ -44,89 +45,59 @@ msgstr ""
 #: keditbookmarks.cpp:59
 msgctxt "QObject|"
 msgid "keditbookmarks could not be started"
-msgstr ""
+msgstr "Не могу да покренем keditbookmarks"
 
 #: keditbookmarks.cpp:66
 msgctxt "QObject|"
 msgid "The keditbookmarks executable was not found"
-msgstr ""
+msgstr "Није нађена наредба keditbookmarks"
 
 #: widgets/kbookmarkcontextmenu.cpp:53
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Add Bookmark Here"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Add Bookmark Here"
 msgstr "Додај обиљеживач овдје"
 
 #: widgets/kbookmarkcontextmenu.cpp:59
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Open Folder in Bookmark Editor"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Open Folder in Bookmark Editor"
 msgstr "Отвори фасциклу у уређивачу обиљеживача"
 
 #: widgets/kbookmarkcontextmenu.cpp:62
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Delete Folder"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Delete Folder"
 msgstr "Обриши фасциклу"
 
 #: widgets/kbookmarkcontextmenu.cpp:67
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Properties"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Properties"
 msgstr "Својства"
 
 #: widgets/kbookmarkcontextmenu.cpp:72
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Copy Link Address"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Copy Link Address"
 msgstr "Копирај адресу везе"
 
 #: widgets/kbookmarkcontextmenu.cpp:75
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Delete Bookmark"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Delete Bookmark"
 msgstr "Обриши обиљеживач"
 
 #: widgets/kbookmarkcontextmenu.cpp:81
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Open Folder in Tabs"
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Open Folder in Tabs"
 msgstr "Отвори фасциклу у језичцима"
 
 #: widgets/kbookmarkcontextmenu.cpp:112
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Cannot add bookmark with empty URL."
 msgctxt "KBookmarkContextMenu|@info"
 msgid "Cannot add bookmark with empty URL."
-msgstr "Не може се додати обиљеживач са празним УРЛ‑ом."
+msgstr "Не могу да додам обиљеживач са празним УРЛ‑ом."
 
 #: widgets/kbookmarkcontextmenu.cpp:141
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Bookmark Folder Deletion"
 msgctxt "KBookmarkContextMenu|@title:window"
 msgid "Bookmark Folder Deletion"
 msgstr "Брисање фасцикле обиљеживача"
 
 #: widgets/kbookmarkcontextmenu.cpp:141
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Bookmark Deletion"
 msgctxt "KBookmarkContextMenu|@title:window"
 msgid "Bookmark Deletion"
 msgstr "Брисање обиљеживача"
@@ -178,12 +149,9 @@ msgstr "Својства обиљеживача"
 
 #: widgets/kbookmarkdialog.cpp:208 widgets/kbookmarkdialog.cpp:246
 #: widgets/kbookmarkdialog.cpp:280
-#, fuzzy
-#| msgctxt "KBookmarkDialog|@title:window"
-#| msgid "New Folder"
 msgctxt "KBookmarkDialog|@action:button"
 msgid "&New Folder…"
-msgstr "Нова фасцикла"
+msgstr "&Нова фасцикла…"
 
 #: widgets/kbookmarkdialog.cpp:212 widgets/kbookmarkdialog.cpp:250
 msgctxt "KBookmarkDialog|@action:button"
@@ -232,134 +200,36 @@ msgid "Bookmarks"
 msgstr "Обиљеживачи"
 
 #: widgets/kbookmarkmenu.cpp:291
-#, fuzzy
-#| msgctxt "KBookmarkContextMenu|"
-#| msgid "Open Folder in Tabs"
 msgctxt "KBookmarkMenu|@action:inmenu"
 msgid "Open Folder in Tabs"
 msgstr "Отвори фасциклу у језичцима"
 
 #: widgets/kbookmarkmenu.cpp:295
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "Open all bookmarks in this folder as a new tab."
 msgctxt "KBookmarkMenu|@info:tooltip"
 msgid "Open all bookmarks in this folder as a new tab"
-msgstr "Отвори све обиљеживаче у овој фасцикли као нови језичак."
+msgstr "Отвори све обиљеживаче у овој фасцикли као нови језичак"
 
 #: widgets/kbookmarkmenu.cpp:311
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "Bookmark Tabs as Folder..."
 msgctxt "KBookmarkMenu|@action:inmenu"
 msgid "Bookmark Tabs as Folder…"
-msgstr "Обиљежи језичке као фасциклу..."
+msgstr "Обиљежи језичке као фасциклу…"
 
 #: widgets/kbookmarkmenu.cpp:319
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "Add a folder of bookmarks for all open tabs."
 msgctxt "KBookmarkMenu|@info:tooltip"
 msgid "Add a folder of bookmarks for all open tabs"
-msgstr "Додај фасциклу обиљеживача за све отворене језичке."
+msgstr "Додај фасциклу обиљеживача за све отворене језичке"
 
 #: widgets/kbookmarkmenu.cpp:358
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "Edit your bookmark collection in a separate window"
 msgctxt "KBookmarkMenu|@info:tooltip"
 msgid "Edit your bookmark collection in a separate window"
 msgstr "Уредите своју збирку обиљеживача у посебном прозору"
 
 #: widgets/kbookmarkmenu.cpp:380
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "New Bookmark Folder..."
 msgctxt "KBookmarkMenu|@action:inmenu"
 msgid "New Bookmark Folder…"
-msgstr "Нова фасцикла обиљеживача..."
+msgstr "Нова фасцикла обиљеживача…"
 
 #: widgets/kbookmarkmenu.cpp:382
-#, fuzzy
-#| msgctxt "KBookmarkMenu|"
-#| msgid "Create a new bookmark folder in this menu"
 msgctxt "KBookmarkMenu|@info:tooltip"
 msgid "Create a new bookmark folder in this menu"
 msgstr "Направи нову фасциклу обиљеживача у овом менију"
-
-#~ msgctxt "KBookmarkDialog|@action:button"
-#~ msgid "&New Folder..."
-#~ msgstr "&Нова фасцикла..."
-
-#~ msgctxt "KBookmarkManager|"
-#~ msgid ""
-#~ "Cannot launch keditbookmarks.\n"
-#~ "\n"
-#~ "Most likely you do not have keditbookmarks currently installed"
-#~ msgstr ""
-#~ "Не могу да покренем уређивање обиљеживача.\n"
-#~ "\n"
-#~ "Вероватно није инсталиран Уређивач обиљеживача (наредба keditbookmarks)."
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid "HTML Files (*.html)"
-#~ msgstr "ХТМЛ фајлови (*.html)"
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid "*.html|HTML Files (*.html)"
-#~ msgstr "*.html|ХТМЛ фајлови (*.html)"
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid ""
-#~ "Could not find %1. Netscape is probably not installed. Aborting the "
-#~ "export."
-#~ msgstr ""
-#~ "Не могу да нађем %1. Нетскејп вероватно није инсталиран. Обустављам увоз."
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid "Netscape not found"
-#~ msgstr "Нетскејп није нађен"
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid "<!-- This file was generated by Konqueror -->"
-#~ msgstr "<!-- Овај фајл је направио К‑освајач -->"
-
-#~ msgctxt "KNSBookmarkImporterImpl|"
-#~ msgid "Bookmarks"
-#~ msgstr "Обиљеживачи"
-
-#~ msgctxt "KOperaBookmarkImporterImpl|"
-#~ msgid "Opera Bookmark Files (*.adr)"
-#~ msgstr "Оперини обиљеживачи (*.adr)"
-
-#~ msgctxt "KOperaBookmarkImporterImpl|"
-#~ msgid "*.adr|Opera Bookmark Files (*.adr)"
-#~ msgstr "*.adr|Оперини обиљеживачи (*.adr)"
-
-#, fuzzy
-#~| msgctxt "KonqBookmarkContextMenu|"
-#~| msgid "Hide in toolbar"
-#~ msgctxt "KonqBookmarkContextMenu|@action:inmenu"
-#~ msgid "Hide in Toolbar"
-#~ msgstr "Сакриј у траци алатки"
-
-#, fuzzy
-#~| msgctxt "KonqBookmarkContextMenu|"
-#~| msgid "Show in toolbar"
-#~ msgctxt "KonqBookmarkContextMenu|@action:inmenu"
-#~ msgid "Show in Toolbar"
-#~ msgstr "Прикажи у траци алатки"
-
-#, fuzzy
-#~| msgctxt "KonqBookmarkContextMenu|"
-#~| msgid "Open in New Window"
-#~ msgctxt "KonqBookmarkContextMenu|@action:inmenu"
-#~ msgid "Open in New Window"
-#~ msgstr "Отвори у новом прозору"
-
-#, fuzzy
-#~| msgctxt "KonqBookmarkContextMenu|"
-#~| msgid "Open in New Tab"
-#~ msgctxt "KonqBookmarkContextMenu|@action:inmenu"
-#~ msgid "Open in New Tab"
-#~ msgstr "Отвори у новом језичку"
