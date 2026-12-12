@@ -13,8 +13,10 @@ class KBookmarkActionPrivate
 public:
     KBookmarkActionPrivate(KBookmarkAction *a, KBookmarkOwner *const o) : q(a), owner(o) {}
 
-    static KBookmarkActionPrivate *get(KBookmarkAction *a) { return a->d; }
-
+    static KBookmarkActionPrivate *get(KBookmarkAction *a)
+    {
+        return a->d.get();
+    }
 
     Qt::MouseButtons buttons = Qt::NoButton;
     KBookmarkAction *const q;

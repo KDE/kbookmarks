@@ -12,7 +12,7 @@
 #include "kbookmarkactioninterface.h"
 
 #include <QAction>
-
+#include <memory>
 class KBookmark;
 class KBookmarkActionPrivate;
 class KBookmarkOwner;
@@ -47,7 +47,7 @@ private Q_SLOTS:
 
 private:
     friend KBookmarkActionPrivate;
-    KBookmarkActionPrivate *d;
+    const std::unique_ptr<KBookmarkActionPrivate> d;
 };
 
 #endif
