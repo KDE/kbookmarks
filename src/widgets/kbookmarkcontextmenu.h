@@ -112,7 +112,7 @@ protected:
     KBookmark bookmark() const;
 
 private Q_SLOTS:
-    KBOOKMARKS_NO_EXPORT void slotAboutToShow();
+    KBOOKMARKSWIDGETS_NO_EXPORT void slotAboutToShow();
 
 private:
     // TODO KF6 dptr it
