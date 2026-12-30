@@ -54,7 +54,7 @@ msgstr "Xatçöpni şu yerga qöşiş"
 #: widgets/kbookmarkcontextmenu.cpp:59
 msgctxt "KBookmarkContextMenu|@action:inmenu"
 msgid "Open Folder in Bookmark Editor"
-msgstr "Jildni xatçöplar tahrirlağiçida oçiş"
+msgstr "Jildni xatçöplar tahrirlagiçida oçiş"
 
 #: widgets/kbookmarkcontextmenu.cpp:62
 msgctxt "KBookmarkContextMenu|@action:inmenu"
