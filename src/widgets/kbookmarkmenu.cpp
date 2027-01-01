@@ -49,15 +49,15 @@ public:
 
     bool eventFilter(QObject *watched, QEvent *event) override
     {
-        Q_ASSERT(watched == parentMenu);
-
         if (inFilter) {
             return false;
         }
 
+        // The menu gets events from its QWidget destructor, when it is no longer a QMenu.
         if (event->type() != QEvent::MouseButtonRelease) {
             return false;
         }
+        Q_ASSERT(watched == parentMenu);
 
         const auto *me = static_cast<QMouseEvent *>(event);
 
